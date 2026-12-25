@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: fhirbridge
+Version: 1.0.0
+Requires-Python: >=3.11
+Requires-Dist: fastapi==0.168.5
+Requires-Dist: uvicorn==0.58.0
+Requires-Dist: sqlalchemy==2.1.10
+Requires-Dist: psycopg[binary]==3.3.11
+Requires-Dist: pydantic==2.14.4
+Provides-Extra: test
+Requires-Dist: httpx2==2.18.2; extra == "test"
+Requires-Dist: pytest==9.2.0; extra == "test"
+Requires-Dist: ruff==0.17.8; extra == "test"

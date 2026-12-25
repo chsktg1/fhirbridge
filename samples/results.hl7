@@ -1,0 +1,5 @@
+MSH|^~\&|SIM|DEMO|BRIDGE|LAB|20260318132500+0000||ORU^R01|SYN-ORU|T|2.5
+PID|1||SYN-001^^^DEMO^MR||Orbit^Aster||19910412|U
+OBR|1|||DEMO^Synthetic panel
+OBX|1|NM|8867-4^Heart rate^LN||78|beats/min|||||F|||20260318132000+0000
+OBX|2|ST|NOTE^Demo^urn:demo:codes||alpha\F\beta||||||F
